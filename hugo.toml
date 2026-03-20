@@ -1,0 +1,78 @@
+baseURL = "https://elarwei.me/"
+title = "Elar Wei"
+theme = "PaperMod"
+paginate = 10
+
+# 默认语言
+defaultContentLanguage = "zh"
+defaultContentLanguageInSubdir = true
+
+# 多语言配置
+[languages]
+  [languages.zh]
+    languageName = "中文"
+    weight = 1
+    title = "Elar Wei"
+    [languages.zh.params]
+      description = "Elar Wei 的个人博客"
+  
+  [languages.en]
+    languageName = "English"
+    weight = 2
+    title = "Elar Wei"
+    [languages.en.params]
+      description = "Elar Wei's personal blog"
+  
+  [languages.fr]
+    languageName = "Français"
+    weight = 3
+    title = "Elar Wei"
+    [languages.fr.params]
+      description = "Blog personnel d'Elar Wei"
+
+[params]
+  env = "production"
+  author = "Elar Wei"
+  defaultTheme = "auto"
+  showShareButtons = true
+  showReadingTime = true
+  showPostNavLinks = true
+  showBreadCrumbs = true
+  showCodeCopyButtons = true
+  showToc = true
+  comments = true
+
+  [params.homeInfoParams]
+    Title = "👋 你好"
+    Content = "欢迎来到我的博客"
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/Elarwei001"
+
+[menu]
+  [[menu.main]]
+    name = "文章"
+    url = "/posts/"
+    weight = 1
+  [[menu.main]]
+    name = "关于"
+    url = "/about/"
+    weight = 2
+  [[menu.main]]
+    name = "搜索"
+    url = "/search/"
+    weight = 3
+
+# 输出格式
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+# Markdown 渲染
+[markup]
+  [markup.highlight]
+    codeFences = true
+    lineNos = true
+    style = "monokai"
+  [markup.goldmark.renderer]
+    unsafe = true
